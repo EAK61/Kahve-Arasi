@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap');
+:root{
+    --coffee:#4a2819;
+    --brown:#8d6044;
+    --cream:#fff4e6;
+    --ink:#39251b}*
+    {box-sizing:border-box}
+body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Nunito',sans-serif
+}
+.site-nav{
+    background:var(--coffee);
+    padding:14px 0
+}
+.navbar-brand{
+    font:1.6rem 'DM Serif Display',serif;color:#fff1dc!important
+}
+.nav-link{
+    color:#f8e8d5!important;
+    margin-left:18px
+}
+.nav-link.active,.nav-link:hover{
+    color:#e6bd8b!important
+}
+.page-heading{
+    padding:45px 0;
+    background:linear-gradient(120deg,#f4dfc7,#fff7ed)
+}
+.page-heading p{
+    color:var(--brown);
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-weight:800
+}
+.page-heading h1{
+    font:clamp(2.8rem,6vw,4rem) 'DM Serif Display',serif
+}
+.page-heading span{
+    color:#806958
+}
+.container h2{font:2rem 'DM Serif Display',serif;margin-bottom:25px}
+.contact-item{display:flex;align-items:flex-start;gap:17px;padding:17px 0;border-bottom:1px solid #e5d1bd}
+.contact-item>span{display:grid;place-items:center;flex:0 0 48px;height:48px;background:var(--coffee);color:#fff0dc;border-radius:50%;font-size:1.3rem}
+.contact-item h3{font-size:1rem;font-weight:800;margin:2px 0 5px}
+.contact-item p{color:#765d4c;margin:0;line-height:1.6}
+.form-panel{background:#fffaf3;padding:30px;border:1px solid #ead9c7;border-radius:20px;box-shadow:0 8px 25px #4a28191a}
+.form-label{font-weight:700}
+.form-control{border-color:#dfcbb7;padding:12px}
+.form-control:focus{border-color:#9d7052;box-shadow:0 0 0 .2rem #9d705233}
+.btn-coffee{background:var(--coffee);color:#fff2df;border-radius:9px;padding:12px;font-weight:800}
+.btn-coffee:hover{background:#75452d;color:white}
+.form-note{font-size:.8rem;color:#927d6b;margin:12px 0 0}
+.site-footer{background:var(--coffee);color:#f7e6d2;padding:22px 0}
