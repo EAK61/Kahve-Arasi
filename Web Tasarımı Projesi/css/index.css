@@ -1,9 +1,113 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap');
-:root{--coffee:#4a2819;--brown:#8d6044;--tan:#b18463;--cream:#fff4e6;--ink:#39251b}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Nunito',sans-serif}
-.site-nav{background:var(--coffee);padding:14px 0}.navbar-brand{font-family:'DM Serif Display',serif;font-size:1.6rem;color:#fff1dc!important}.nav-link{color:#f8e8d5!important;margin-left:18px}.nav-link:hover,.nav-link.active{color:#e6bd8b!important}
-.hero{min-height:470px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(35,19,12,.88),rgba(35,19,12,.18)),url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=90') center/cover;color:white}
-.hero-content{padding-top:70px;padding-bottom:70px}.eyebrow{text-transform:uppercase;letter-spacing:3px;color:#edc99e;font-weight:800}.hero h1{font:clamp(3rem,7vw,5.5rem)/1.03 'DM Serif Display',serif}.hero .lead{max-width:520px;font-size:1.2rem}.btn-coffee{background:#e9c49b;color:#382116;border:0;border-radius:30px;padding:12px 25px;font-weight:800}.btn-coffee:hover{background:#fff0dc;color:#382116}
-.section-heading span{color:var(--brown);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}.section-heading h2{font:2.5rem 'DM Serif Display',serif}.section-heading p{color:#806958}
-.product-card{height:100%;background:#fffaf3;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #4a28191a;border:1px solid #ead9c7;transition:transform .2s}.product-card:hover{transform:translateY(-5px)}.product-card img{width:100%;height:190px;object-fit:cover}.product-card h3{font-size:1.08rem;font-weight:800}.product-card p{font-size:.9rem;color:#806958;min-height:42px;margin-bottom:8px}.product-card strong{color:#8a4f2d}
-.site-footer{background:var(--coffee);color:#f7e6d2;padding:22px 0}
+:root{
+  --coffee:#4a2819;
+  --brown:#8d6044;
+  --tan:#b18463;
+  --cream:#fff4e6;
+  --ink:#39251b
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--cream);
+  color:var(--ink);
+  font-family:'Nunito',sans-serif
+}
+.site-nav{
+  background:var(--coffee);
+  padding:14px 0
+}
+.navbar-brand{
+  font-family:'DM Serif Display',serif;
+  font-size:1.6rem;
+  color:#fff1dc!important
+}
+.nav-link{
+  color:#f8e8d5!important;
+  margin-left:18px
+}
+.nav-link:hover,.nav-link.active{
+  color:#e6bd8b!important
+}
+.hero{
+  min-height:470px;
+  display:flex;
+  align-items:center;
+  background:linear-gradient(90deg,rgba(35,19,12,.88),rgba(35,19,12,.18)),url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=90') center/cover;
+  color:white
+}
+.hero-content{
+  padding-top:70px;
+  padding-bottom:70px
+}
+.eyebrow{
+  text-transform:uppercase;
+  letter-spacing:3px;
+  color:#edc99e;
+  font-weight:800
+}
+.hero h1{
+  font:clamp(3rem,7vw,5.5rem)/1.03 'DM Serif Display',serif
+}
+.hero .lead{
+  max-width:520px;
+  font-size:1.2rem
+}
+.btn-coffee{
+  background:#e9c49b;
+  color:#382116;
+  border:0;
+  border-radius:30px;
+  padding:12px 25px;
+  font-weight:800
+}
+.btn-coffee:hover{
+  background:#fff0dc;
+  color:#382116
+}
+.section-heading span{
+  color:var(--brown);
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-size:.8rem
+}
+.section-heading h2{
+  font:2.5rem 'DM Serif Display',serif
+}
+.section-heading p{
+  color:#806958
+}
+.product-card{
+  height:100%;
+  background:#fffaf3;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 8px 24px #4a28191a;
+  border:1px solid #ead9c7;
+  transition:transform .2s
+}
+.product-card:hover{
+  transform:translateY(-5px)
+}
+.product-card img{
+  width:100%;
+  height:190px;
+  object-fit:cover
+}.product-card h3{
+  font-size:1.08rem;
+  font-weight:800
+}
+.product-card p{
+  font-size:.9rem;
+  color:#806958;
+  min-height:42px;
+  margin-bottom:8px
+}
+.product-card strong{
+  color:#8a4f2d
+}
+.site-footer{
+  background:var(--coffee);
+  color:#f7e6d2;
+  padding:22px 0
+}
