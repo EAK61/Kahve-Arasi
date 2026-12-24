@@ -1,4 +1,84 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap');
-:root{--coffee:#4a2819;--brown:#8d6044;--cream:#fff4e6;--ink:#39251b}*{box-sizing:border-box}body{background:var(--cream);color:var(--ink);font-family:'Nunito',sans-serif}.site-nav{background:var(--coffee);padding:14px 0}.navbar-brand{font:1.6rem 'DM Serif Display',serif;color:#fff1dc!important}.nav-link{color:#f8e8d5!important;margin-left:18px}.nav-link.active,.nav-link:hover{color:#e6bd8b!important}
-.page-banner{padding:55px 0;background:linear-gradient(120deg,#f4dfc7,#fff7ed)}.page-banner p{color:var(--brown);letter-spacing:2px;text-transform:uppercase;font-weight:800}.page-banner h1{font:clamp(2.8rem,6vw,4rem) 'DM Serif Display',serif}.page-banner span{color:#806958}.category-title{font:2rem 'DM Serif Display',serif;border-bottom:2px solid #dfc6ad;padding-bottom:10px;margin-bottom:25px}
-.menu-card{height:100%;overflow:hidden;border-radius:15px;background:#fffaf3;box-shadow:0 6px 20px #4a28191a;border:1px solid #ead9c7}.menu-card img{width:100%;height:165px;object-fit:cover}.menu-card div{padding:14px}.menu-card h3{font-size:1rem;font-weight:800;margin-bottom:5px}.menu-card p{font-size:.83rem;color:#806958;margin-bottom:8px}.menu-card b{color:#8a4f2d}.site-footer{background:var(--coffee);color:#f7e6d2;padding:22px 0}
+:root{
+  --coffee:#4a2819;
+  --brown:#8d6044;
+  --cream:#fff4e6;
+  --ink:#39251b
+}
+*{box-sizing:border-box}
+body{
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'Nunito',sans-serif
+}
+.site-nav{
+  background:var(--coffee);
+  padding:14px 0
+}
+.navbar-brand{
+  font:1.6rem 'DM Serif Display',serif;
+  color:#fff1dc!important
+}
+.nav-link{
+  color:#f8e8d5!important;
+  margin-left:18px
+}
+.nav-link.active,.nav-link:hover{
+  color:#e6bd8b!important
+}
+.page-banner{
+  padding:55px 0;
+  background:linear-gradient(120deg,#f4dfc7,#fff7ed)
+}
+.page-banner p{
+  color:var(--brown);
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-weight:800
+}
+.page-banner h1{
+  font:clamp(2.8rem,6vw,4rem) 'DM Serif Display',serif
+}
+.page-banner span{
+  color:#806958
+}
+.category-title{
+  font:2rem 'DM Serif Display',serif;
+  border-bottom:2px solid #dfc6ad;
+  padding-bottom:10px;
+  margin-bottom:25px
+}
+.menu-card{
+  height:100%;
+  overflow:hidden;
+  border-radius:15px;
+  background:#fffaf3;
+  box-shadow:0 6px 20px #4a28191a;
+  border:1px solid #ead9c7
+}
+.menu-card img{
+  width:100%;
+  height:165px;
+  object-fit:cover
+}
+.menu-card div{
+  padding:14px
+}
+.menu-card h3{
+  font-size:1rem;
+  font-weight:800;
+  margin-bottom:5px
+}
+.menu-card p{
+  font-size:.83rem;
+  color:#806958;
+  margin-bottom:8px
+}
+.menu-card b{
+  color:#8a4f2d
+}
+.site-footer{
+  background:var(--coffee);
+  color:#f7e6d2;
+  padding:22px 0
+}
