@@ -1,15 +1,15 @@
-var aramaKutusu = document.getElementById("urunAra");
+let aramaKutusu = document.getElementById("urunAra");
 
 if (aramaKutusu) {
-    var urunKartlari = document.querySelectorAll(".menu-card");
-    var aramaSonucu = document.getElementById("aramaSonucu");
+    let urunKartlari = document.querySelectorAll(".menu-card");
+    let aramaSonucu = document.getElementById("aramaSonucu");
 
     aramaKutusu.addEventListener("keyup", function () {
-        var arananKelime = aramaKutusu.value.toLowerCase();
-        var gorunenUrun = 0;
+        let arananKelime = aramaKutusu.value.toLowerCase();
+        let gorunenUrun = 0;
 
-        for (var i = 0; i < urunKartlari.length; i++) {
-            var urunBilgisi = urunKartlari[i].innerText.toLowerCase();
+        for (let i = 0; i < urunKartlari.length; i++) {
+            let urunBilgisi = urunKartlari[i].innerText.toLowerCase();
 
             if (urunBilgisi.indexOf(arananKelime) !== -1) {
                 urunKartlari[i].parentElement.style.display = "";
@@ -27,16 +27,16 @@ if (aramaKutusu) {
     });
 }
 
-var iletisimFormu = document.getElementById("iletisimForm");
+let iletisimFormu = document.getElementById("iletisimForm");
 
 if (iletisimFormu) {
     iletisimFormu.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        var ad = document.getElementById("name").value.trim();
-        var eposta = document.getElementById("email").value.trim();
-        var mesaj = document.getElementById("message").value.trim();
-        var formMesaji = document.getElementById("formMesaji");
+        let ad = document.getElementById("name").value.trim();
+        let eposta = document.getElementById("email").value.trim();
+        let mesaj = document.getElementById("message").value.trim();
+        let formMesaji = document.getElementById("formMesaji");
 
         if (ad === "" || eposta === "" || mesaj === "") {
             formMesaji.innerHTML = "Lütfen bütün alanları doldurun.";
